@@ -122,13 +122,6 @@ O projeto pode ser publicado diretamente no **Streamlit Community Cloud**:
 
 ---
 
-## Próximos Passos
-
-- [ ] Adicionar capturas de tela ou GIF demonstrando o fluxo completo com um dataset de exemplo.
-- [ ] Publicar versão online no Streamlit Community Cloud com link de demonstração.
-- [ ] Integrar automação opcional via **n8n** (webhooks) para envio automático de relatórios por e-mail.
-
----
 
 ## Autora
 
